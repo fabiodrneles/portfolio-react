@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Icon from "@/components/ui/Icon";
 import TestRunner from "./TestRunner";
-import { socialLinks } from "@/data/portfolio";
+import OrcidIcon from "@/components/ui/OrcidIcon";
+import { ORCID_ID, ORCID_URL, socialLinks } from "@/data/portfolio";
 import "./home.css";
 
 const Hero = ({ dict }) => {
@@ -38,12 +39,17 @@ const Hero = ({ dict }) => {
               <span className="hero__stat-label">{stat.label}</span>
             </div>
           ))}
-          <div className="hero__social">
-            {socialLinks.map(({ platform, label, url }) => (
-              <a key={platform} href={url} className="icon-button" aria-label={label} target="_blank" rel="noreferrer">
-                <Icon name={platform} size={18} strokeWidth={1.6} />
-              </a>
-            ))}
+          <div className="hero__links">
+            <div className="hero__social">
+              {socialLinks.map(({ platform, label, url }) => (
+                <a key={platform} href={url} className="icon-button" aria-label={label} target="_blank" rel="noreferrer">
+                  <Icon name={platform} size={18} strokeWidth={1.6} />
+                </a>
+              ))}
+            </div>
+            <a href={ORCID_URL} className="icon-button orcid-link" aria-label={`ORCID iD ${ORCID_ID}`} target="_blank" rel="noreferrer me">
+              <OrcidIcon size={20} />
+            </a>
           </div>
         </div>
       </div>

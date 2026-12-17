@@ -8,6 +8,9 @@ export const CV_URLS = { pt: "/CV-FABIO-DARCI-DORNELES.pdf", en: "/CV-FABIO-DARC
 export const cvUrl = (lang) => (lang === "pt" ? CV_URLS.pt : CV_URLS.en);
 export const GITHUB_URL = "https://github.com/fabiodrneles";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/fabiodrneles/";
+// Identificador de pesquisador (specs/015). Fica fora de socialLinks: a home exige dois links em .hero__social.
+export const ORCID_ID = "0009-0000-4820-5265";
+export const ORCID_URL = `https://orcid.org/${ORCID_ID}`;
 
 export const socialLinks = [
   { platform: "github", label: "GitHub", url: GITHUB_URL },
