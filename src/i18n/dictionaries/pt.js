@@ -178,8 +178,6 @@ const pt = {
   },
   footer: {
     rights: "Todos os direitos reservados.",
-    build: "build",
-    passing: "passando",
     backToTop: "Voltar ao topo",
     privacy: "Política de Privacidade",
   },

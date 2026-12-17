@@ -85,10 +85,6 @@
   color: var(--night-muted);
 }
 
-.footer__passing {
-  color: var(--shu-night);
-}
-
 .footer :focus-visible {
   outline-color: var(--shu-night);
 }

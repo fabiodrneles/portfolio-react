@@ -177,8 +177,6 @@ const fr = {
   },
   footer: {
     rights: "Tous droits réservés.",
-    build: "build",
-    passing: "réussi",
     backToTop: "Retour en haut",
     privacy: "Politique de confidentialité",
   },

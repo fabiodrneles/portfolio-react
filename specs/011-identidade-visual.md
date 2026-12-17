@@ -31,6 +31,7 @@ Fotos, página Sobre separada, tema escuro alternativo, mudança de nome da marc
 ## Decisões
 - Light como tema único: papel e tinta comunicam ofício; o escuro aparece só em painéis técnicos, para o contraste entre tradição e tecnologia.
 - Newsreader fixada em tamanho ótico 48 e pesos 400 a 500 para pesar cerca de 38 KB por arquivo (spec 007).
+- Rodapé sem o selo fixo "build passando" (removido em 2026-12-17): não refletia o CI real e o vermelho de destaque era lido como falha. A prova de qualidade é a página "Qualidade deste site".
 - A ficha de inspeção mantém os textos que os testes conferem ("Todos os testes passaram" e traduções).
 
 ## Arquivos principais
