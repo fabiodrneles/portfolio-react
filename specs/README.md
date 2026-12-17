@@ -41,3 +41,4 @@ Toda mudança começa numa spec curta e termina com a spec atualizada. Assim o c
 | [013-dashboard-administracao](013-dashboard-administracao.md) | Painel em /painel com GitHub como armazenamento e tradução automática | em implementação |
 | [014-estudo-de-caso](014-estudo-de-caso.md) | Estudos de caso em /projects/<id>: sdd-kit, Go Release Manager e CV Craft | implementada |
 | [015-orcid](015-orcid.md) | ORCID na home, no rodapé, nos artigos e no JSON-LD | implementada |
+| [016-skill-publicar-artigo](016-skill-publicar-artigo.md) | Skill que escreve e publica artigos em PT, EN e FR | implementada |
