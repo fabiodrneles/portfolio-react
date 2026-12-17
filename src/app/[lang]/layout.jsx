@@ -9,7 +9,7 @@ import { display, body, mono } from "@/lib/fonts";
 import { getDictionary } from "@/i18n/dictionaries";
 import { hasLocale, localeInfo, locales } from "@/i18n/config";
 import { alternatesFor } from "@/i18n/metadata";
-import { GITHUB_URL, LINKEDIN_URL, stack } from "@/data/portfolio";
+import { GITHUB_URL, LINKEDIN_URL, ORCID_ID, ORCID_URL, stack } from "@/data/portfolio";
 
 // Só existem as páginas dos idiomas configurados; qualquer outro prefixo vira 404.
 export const dynamicParams = false;
@@ -65,7 +65,8 @@ export default async function RootLayout({ children, params }) {
     jobTitle: dict.meta.jobTitle,
     url: SITE_URL,
     knowsAbout: stack,
-    sameAs: [LINKEDIN_URL, GITHUB_URL],
+    sameAs: [LINKEDIN_URL, GITHUB_URL, ORCID_URL],
+    identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: ORCID_ID },
   };
   const websiteJsonLd = {
     "@context": "https://schema.org",

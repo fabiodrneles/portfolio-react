@@ -40,3 +40,4 @@ Toda mudança começa numa spec curta e termina com a spec atualizada. Assim o c
 | [012-troca-de-idioma-sem-salto](012-troca-de-idioma-sem-salto.md) | Troca de idioma mantém a posição de rolagem | implementada |
 | [013-dashboard-administracao](013-dashboard-administracao.md) | Painel em /painel com GitHub como armazenamento e tradução automática | em implementação |
 | [014-estudo-de-caso](014-estudo-de-caso.md) | Estudos de caso em /projects/<id>: sdd-kit, Go Release Manager e CV Craft | implementada |
+| [015-orcid](015-orcid.md) | ORCID na home, no rodapé, nos artigos e no JSON-LD | implementada |

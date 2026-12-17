@@ -96,6 +96,13 @@
   margin-left: auto;
 }
 
+/* Redes + ORCID na mesma linha (specs/015); .hero__social segue só com as redes */
+.hero__links {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
 /*=============== FICHA DE INSPEÇÃO ===============*/
 /* O painel noturno é a parte "tecnologia": tinta escura, dados em fonte mono, um carimbo */
 .inspection {
@@ -626,7 +633,8 @@
     gap: 1rem 2rem;
   }
 
-  .hero__social {
+  .hero__social,
+  .hero__links {
     margin-left: 0;
   }
 

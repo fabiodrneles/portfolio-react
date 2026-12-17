@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Icon from "@/components/ui/Icon";
-import { socialLinks } from "@/data/portfolio";
+import OrcidIcon from "@/components/ui/OrcidIcon";
+import { ORCID_ID, ORCID_URL, socialLinks } from "@/data/portfolio";
 import { localePath } from "@/i18n/config";
 import "./footer.css";
 
@@ -45,6 +46,9 @@ const Footer = ({ lang, dict }) => {
               <Icon name={platform} size={18} strokeWidth={1.8} />
             </a>
           ))}
+          <a href={ORCID_URL} className="icon-button orcid-link" aria-label={`ORCID iD ${ORCID_ID}`} target="_blank" rel="noreferrer me">
+            <OrcidIcon size={20} />
+          </a>
         </div>
       </div>
 
